@@ -1,6 +1,6 @@
-#Welcome to the hello-world wiki!  
+![](https://github.com/tro8/hello-world/wiki/Home/image-1.png)
 
-#1行目
+#Welcome to the hello-world wiki!  
 
 手紙は旅をする．  
 すり切れそうな思い出を刻みつけ，宛ての無い道を漂う．  
