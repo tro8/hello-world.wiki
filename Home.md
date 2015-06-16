@@ -1,4 +1,4 @@
-![](https://github.com/tro8/hello-world/wiki/Home/image-1.png)
+![](https://github.com/tro8/hello-world/wiki/image-1.png)
 
 #Welcome to the hello-world wiki!  
 
